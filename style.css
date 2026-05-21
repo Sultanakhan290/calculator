@@ -1,0 +1,24 @@
+#Calculator{
+    margin: 0;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cal{
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+
+button {
+  margin: 5px;
+  width: 50px;
+  height: 50px;
+}
+#display {
+  width: 240px;
+  height: 50px;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
